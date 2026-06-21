@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "itemName": "Iron Pickaxe",
+      "type": "Shield",
+      "spritePath": "Sprites/Items/Tools/Pickaxes/Iron_Pickaxe",
+      "useCooldown": 0.5,
+      "maxStack": 1,
+      "description": "A strong pickaxe.",
+      "miningPower": 3,
+      "itemDurability": 100,
+      "meleeAttackDamage": 2
+    },
+    {
+      "id": 2,
+      "itemName": "Dirt Block",
+      "type": "Block",
+      "spritePath": "Sprites/Items/Blocks/Dirt_Block",
+      "useCooldown": 0.5,
+      "maxStack": 999,
+      "description": "A simple block of dirt.",
+      "tileBasePath": "Tiles/Tileset_1",
+      "defaultPaintID": 0,
+      "blockHealth": 1,
+      "solidState": 1
+    },
+    {
+      "id": 3,
+      "itemName": "Stone Block",
+      "type": "Block",
+      "spritePath": "Sprites/Items/Blocks/Stone_Block",
+      "useCooldown": 0.5,
+      "maxStack": 999,
+      "description": "A sturdy block of stone.",
+      "tileBasePath": "Tiles/Tileset_18",
+      "defaultPaintID": 0,
+      "blockHealth": 5,
+      "solidState": 1
+    },
+
+    {
+      "id": 4,
+      "itemName": "Iron Broadsword",
+      "type": "Shield",
+      "spritePath": "Sprites/Items/Melee_weapons/Swords/Broadswords/Iron_Broadsword",
+      "useCooldown": 0.5,
+      "maxStack": 1,
+      "description": "A strong sword.",
+      "meleeAttackDamage": 5
+    }
+  ]
+}
